@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Manager</title>
+    <style>
+      body {
+        font-family: system-ui, sans-serif;
+        max-width: 600px;
+        margin: 50px auto;
+        padding: 20px;
+        background-color: #f0f4f8;
+      }
+      .container {
+        background: white;
+        padding: 30px;
+        border-radius: 10px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      }
+      h1 {
+        color: #2c3e50;
+        margin-bottom: 20px;
+      }
+      .input-section {
+        margin-bottom: 30px;
+      }
+      input {
+        padding: 10px;
+        margin: 5px 0;
+        width: 100%;
+        border: 2px solid #ddd;
+        border-radius: 5px;
+        font-size: 16px;
+        box-sizing: border-box;
+      }
+      button {
+        padding: 10px 20px;
+        background-color: #3498db;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        font-size: 16px;
+        width: 100%;
+        margin-top: 10px;
+      }
+      button:hover {
+        background-color: #2980b9;
+      }
+      .contacts-list {
+        margin-top: 30px;
+      }
+      .contact-item {
+        padding: 15px;
+        background-color: #f8f9fa;
+        border-left: 4px solid #3498db;
+        margin-bottom: 10px;
+        border-radius: 5px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+      .contact-info h3 {
+        margin: 0;
+        color: #2c3e50;
+      }
+      .contact-info p {
+        margin: 5px 0 0 0;
+        color: #7f8c8d;
+      }
+      .delete-btn {
+        background-color: #e74c3c;
+        padding: 8px 15px;
+        width: auto;
+        margin: 0;
+      }
+      .delete-btn:hover {
+        background-color: #c0392b;
+      }
+      .empty-message {
+        text-align: center;
+        color: #95a5a6;
+        padding: 20px;
+      }
+      .stats {
+        text-align: center;
+        color: #7f8c8d;
+        margin-top: 20px;
+        padding-top: 20px;
+        border-top: 1px solid #ddd;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>📇 Contact Manager</h1>
+      <div class="input-section">
+        <input type="text" id="nameInput" placeholder="Enter contact name" />
+        <input type="email" id="emailInput" placeholder="Enter contact email" />
+        <button onclick="addContact()">Add Contact</button>
+      </div>
+      <div class="contacts-list" id="contactsList">
+        <p class="empty-message">No contacts yet. Add one above!</p>
+      </div>
+      <div class="stats" id="stats">Total Contacts: 0</div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
